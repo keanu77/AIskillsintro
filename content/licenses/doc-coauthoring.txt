@@ -1,4 +1,4 @@
-Source: https://github.com/anthropics/skills/tree/ca45fc496a3436251f191354091d557da31c15b5/skills/doc-coauthoring
-Commit: ca45fc496a3436251f191354091d557da31c15b5
+Source: https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/doc-coauthoring
+Commit: e4bb5d960d87126ff3b3a8af1a104b7db67560ba
 Declared license: not declared
 Mirror decision: missing-license

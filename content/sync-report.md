@@ -1,19 +1,19 @@
-# 每週 Skills 更新 — 2026-11-02
+# 每週 Skills 更新 — 2026-11-30
 
-固定來源：5 個；上游項目：246 個 Skills。
+固定來源：5 個；上游項目：241 個 Skills。
 
 - 新增（0）：無
-- 內容／中繼資料更新（4）：`huggingface--hf-cli`, `mcp-builder`, `vercel--deploy-to-vercel`, `vercel--react-view-transitions`
-- 移除（0）：無
+- 內容／中繼資料更新（9）：`document-skills--docx`, `document-skills--pdf`, `document-skills--pptx`, `document-skills--xlsx`, `huggingface--hf-mem`, `huggingface--huggingface-gradio`, `huggingface--huggingface-vision-trainer`, `huggingface--train-sentence-transformers`, `vercel--web-design-guidelines`
+- 移除（5）：`huggingface--huggingface-community-evals`, `huggingface--huggingface-llm-trainer`, `huggingface--huggingface-local-models`, `huggingface--huggingface-paper-publisher`, `huggingface--huggingface-tool-builder`
 
-- anthropics/skills: `ca45fc496a3436251f191354091d557da31c15b5`
-- K-Dense-AI/scientific-agent-skills: `5f2bc0341354fd5590aef76a533ada1e1e5b4e62`
-- openai/plugins: `0722921d5542fc593105c27bd52630babd8b8c2a`
-- vercel-labs/agent-skills: `1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62`
-- huggingface/skills: `25910b3d0ba31a2ba102f901cdc9e008c278a69c`
+- anthropics/skills: `e4bb5d960d87126ff3b3a8af1a104b7db67560ba`
+- K-Dense-AI/scientific-agent-skills: `4c84072e38c381581b8217a314211d24cc20a4d3`
+- openai/plugins: `981b02c0c44058b595f3b4180002c3ae3c806d40`
+- vercel-labs/agent-skills: `5a37a6329fbad3666c3207392a6a7c0110e92efb`
+- huggingface/skills: `aafb3adfb80951cc90836cc6fd17bb345aa49eef`
 
 GitHub 候選探索：ok；保留 10 個候選。
-最近成功確認：2026-11-02T07:17:48.335Z。
+最近成功確認：2026-11-30T09:30:19.650Z。
 
 新增項目中，尚無中文介紹者維持待整理狀態；中文摘要與人工審閱由維護者處理。程式僅讀取來源資料，未執行上游 Skill。
 
