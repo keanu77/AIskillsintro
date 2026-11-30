@@ -1,6 +1,30 @@
 {
   "runs": [
     {
+      "date": "2026-11-30",
+      "baseline": false,
+      "added": [],
+      "changed": [
+        "document-skills--docx",
+        "document-skills--pdf",
+        "document-skills--pptx",
+        "document-skills--xlsx",
+        "huggingface--hf-mem",
+        "huggingface--huggingface-gradio",
+        "huggingface--huggingface-vision-trainer",
+        "huggingface--train-sentence-transformers",
+        "vercel--web-design-guidelines"
+      ],
+      "removed": [
+        "huggingface--huggingface-community-evals",
+        "huggingface--huggingface-llm-trainer",
+        "huggingface--huggingface-local-models",
+        "huggingface--huggingface-paper-publisher",
+        "huggingface--huggingface-tool-builder"
+      ],
+      "total": 241
+    },
+    {
       "date": "2026-11-02",
       "baseline": false,
       "added": [],

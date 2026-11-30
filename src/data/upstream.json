@@ -1,45 +1,45 @@
 {
-  "syncedAt": "2026-11-02",
+  "syncedAt": "2026-11-30",
   "sources": [
     {
       "id": "anthropic",
       "repo": "anthropics/skills",
-      "sha": "ca45fc496a3436251f191354091d557da31c15b5",
-      "stars": 186474,
-      "pushedAt": "2026-10-28T19:20:39Z",
-      "observedAt": "2026-11-02T07:17:48.335Z"
+      "sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "stars": 202514,
+      "pushedAt": "2026-11-16T14:22:50Z",
+      "observedAt": "2026-11-30T09:30:19.650Z"
     },
     {
       "id": "k-dense",
       "repo": "K-Dense-AI/scientific-agent-skills",
-      "sha": "5f2bc0341354fd5590aef76a533ada1e1e5b4e62",
-      "stars": 55726,
-      "pushedAt": "2026-10-26T09:36:15Z",
-      "observedAt": "2026-11-02T07:17:48.335Z"
+      "sha": "4c84072e38c381581b8217a314211d24cc20a4d3",
+      "stars": 59000,
+      "pushedAt": "2026-11-30T09:18:39Z",
+      "observedAt": "2026-11-30T09:30:19.650Z"
     },
     {
       "id": "openai",
       "repo": "openai/plugins",
-      "sha": "0722921d5542fc593105c27bd52630babd8b8c2a",
-      "stars": 7708,
-      "pushedAt": "2026-10-30T16:35:10Z",
-      "observedAt": "2026-11-02T07:17:48.335Z"
+      "sha": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "stars": 8459,
+      "pushedAt": "2026-11-18T19:14:28Z",
+      "observedAt": "2026-11-30T09:30:19.650Z"
     },
     {
       "id": "vercel",
       "repo": "vercel-labs/agent-skills",
-      "sha": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62",
-      "stars": 33375,
-      "pushedAt": "2026-10-28T19:17:28Z",
-      "observedAt": "2026-11-02T07:17:48.335Z"
+      "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "stars": 35200,
+      "pushedAt": "2026-11-20T19:20:13Z",
+      "observedAt": "2026-11-30T09:30:19.650Z"
     },
     {
       "id": "huggingface",
       "repo": "huggingface/skills",
-      "sha": "25910b3d0ba31a2ba102f901cdc9e008c278a69c",
-      "stars": 11252,
-      "pushedAt": "2026-10-30T14:12:53Z",
-      "observedAt": "2026-11-02T07:17:48.335Z"
+      "sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
+      "stars": 11432,
+      "pushedAt": "2026-11-26T15:52:32Z",
+      "observedAt": "2026-11-30T09:30:19.650Z"
     }
   ],
   "skills": [
@@ -845,15 +845,15 @@
       "dir": "docx",
       "path": "skills/docx",
       "name": "docx",
-      "license": "Proprietary. LICENSE.txt has complete terms",
+      "license": "Apache-2.0",
       "plugin": "document-skills",
-      "mirrored": false,
+      "mirrored": true,
       "compatibility": null,
       "declaredAgents": [
         "claude-code"
       ],
       "installMode": "skill",
-      "contentHash": "8c3b0f4e89397b54d4578dc62166e7272953396f29e6896818ebc03ca1dd90cd"
+      "contentHash": "b8ae4d22f2fcfb000c089ca2da4d14fe3bdf3c9d2fcea5ca090f9b4f59869ce9"
     },
     {
       "slug": "document-skills--pdf",
@@ -861,15 +861,15 @@
       "dir": "pdf",
       "path": "skills/pdf",
       "name": "pdf",
-      "license": "Proprietary. LICENSE.txt has complete terms",
+      "license": "Apache-2.0",
       "plugin": "document-skills",
-      "mirrored": false,
+      "mirrored": true,
       "compatibility": null,
       "declaredAgents": [
         "claude-code"
       ],
       "installMode": "skill",
-      "contentHash": "31337d87546ef6738bb85a7297bcf52c0c598daf628c806299f98db0e106c08e"
+      "contentHash": "16fdb953d1a72944ec6e92ad9b8a85a4ca31530a7ff5349a7a1286c8d94c8f48"
     },
     {
       "slug": "document-skills--pptx",
@@ -877,15 +877,15 @@
       "dir": "pptx",
       "path": "skills/pptx",
       "name": "pptx",
-      "license": "Proprietary. LICENSE.txt has complete terms",
+      "license": "Apache-2.0",
       "plugin": "document-skills",
-      "mirrored": false,
+      "mirrored": true,
       "compatibility": null,
       "declaredAgents": [
         "claude-code"
       ],
       "installMode": "skill",
-      "contentHash": "89f9a583e0074d9e9e30f820e3fa047de7a3da754c45214e85c7bd5bf3a08382"
+      "contentHash": "496bc1013bf746de0f6fdf1d02faab5431761b940405bb5454578b6161214517"
     },
     {
       "slug": "document-skills--xlsx",
@@ -893,15 +893,15 @@
       "dir": "xlsx",
       "path": "skills/xlsx",
       "name": "xlsx",
-      "license": "Proprietary. LICENSE.txt has complete terms",
+      "license": "Apache-2.0",
       "plugin": "document-skills",
-      "mirrored": false,
+      "mirrored": true,
       "compatibility": null,
       "declaredAgents": [
         "claude-code"
       ],
       "installMode": "skill",
-      "contentHash": "eabb152c9cb4a9ecd58ca047ae2ea4e86cbeba994e9b6b9a5cbb6a901dc11054"
+      "contentHash": "ea9f6767de8f4208241ec53b73ad5d87ab8ef55946aec696bfff5a4f915856f8"
     },
     {
       "slug": "esm",
@@ -1495,7 +1495,7 @@
       "dir": "hf-mem",
       "path": "skills/hf-mem",
       "name": "hf-mem",
-      "license": "Apache-2.0",
+      "license": "MIT",
       "plugin": null,
       "mirrored": true,
       "compatibility": null,
@@ -1506,7 +1506,7 @@
         "cursor"
       ],
       "installMode": "skill",
-      "contentHash": "11c679d5eb067a0d2519166215dab6a1b739d37a55291a62401dd74f32451649"
+      "contentHash": "a82366f482f1ee9e9e52c6d521e6fff71b2b4f5f52840e5714e0ad59d6a57576"
     },
     {
       "slug": "huggingface--huggingface-best",
@@ -1526,25 +1526,6 @@
       ],
       "installMode": "skill",
       "contentHash": "c194d33c8cfef09f9931377ac7ff1f132eeeead1fb42d6be8be351b557988f9f"
-    },
-    {
-      "slug": "huggingface--huggingface-community-evals",
-      "source": "huggingface",
-      "dir": "huggingface-community-evals",
-      "path": "skills/huggingface-community-evals",
-      "name": "huggingface-community-evals",
-      "license": "Apache-2.0",
-      "plugin": null,
-      "mirrored": true,
-      "compatibility": null,
-      "declaredAgents": [
-        "claude-code",
-        "codex",
-        "gemini-cli",
-        "cursor"
-      ],
-      "installMode": "skill",
-      "contentHash": "a55a43b9b741f974b10a5f1ea36f59c33536099bbebd17224b5d06233c6af506"
     },
     {
       "slug": "huggingface--huggingface-datasets",
@@ -1582,45 +1563,7 @@
         "cursor"
       ],
       "installMode": "skill",
-      "contentHash": "e77156518143fa0f69261063523a255a27e91d767e6a839ea1dd0f7ded62f93e"
-    },
-    {
-      "slug": "huggingface--huggingface-llm-trainer",
-      "source": "huggingface",
-      "dir": "huggingface-llm-trainer",
-      "path": "skills/huggingface-llm-trainer",
-      "name": "huggingface-llm-trainer",
-      "license": "Apache-2.0",
-      "plugin": null,
-      "mirrored": true,
-      "compatibility": null,
-      "declaredAgents": [
-        "claude-code",
-        "codex",
-        "gemini-cli",
-        "cursor"
-      ],
-      "installMode": "skill",
-      "contentHash": "c1aa278577c80ce9fb7c887236e09358bac438448dc3585525446740a87c7660"
-    },
-    {
-      "slug": "huggingface--huggingface-local-models",
-      "source": "huggingface",
-      "dir": "huggingface-local-models",
-      "path": "skills/huggingface-local-models",
-      "name": "huggingface-local-models",
-      "license": "Apache-2.0",
-      "plugin": null,
-      "mirrored": true,
-      "compatibility": null,
-      "declaredAgents": [
-        "claude-code",
-        "codex",
-        "gemini-cli",
-        "cursor"
-      ],
-      "installMode": "skill",
-      "contentHash": "ce268577c79e0c5a6023790c5c34b569dbe3f108156dc95b51b4d72a7fc62b5c"
+      "contentHash": "fcb361a3f61e9f789a5f1fac559b3a3e13e0e4eab7d20e1ed1f9990ae8a5511b"
     },
     {
       "slug": "huggingface--huggingface-lora-space-builder",
@@ -1640,25 +1583,6 @@
       ],
       "installMode": "skill",
       "contentHash": "88ddae101d0c233d8d8a6423c0d95379f7ba3b012f1e9a4c79cbe5d7593a0c13"
-    },
-    {
-      "slug": "huggingface--huggingface-paper-publisher",
-      "source": "huggingface",
-      "dir": "huggingface-paper-publisher",
-      "path": "skills/huggingface-paper-publisher",
-      "name": "huggingface-paper-publisher",
-      "license": "Apache-2.0",
-      "plugin": null,
-      "mirrored": true,
-      "compatibility": null,
-      "declaredAgents": [
-        "claude-code",
-        "codex",
-        "gemini-cli",
-        "cursor"
-      ],
-      "installMode": "skill",
-      "contentHash": "8afc4704ec3b54f1ec30be9db4d249df701d878eab6897eb3d9184a1e3c07489"
     },
     {
       "slug": "huggingface--huggingface-papers",
@@ -1699,25 +1623,6 @@
       "contentHash": "60fbac8b2234bcbffd0ba567ae996c2db144ae42eb0783e9706520b002f3df61"
     },
     {
-      "slug": "huggingface--huggingface-tool-builder",
-      "source": "huggingface",
-      "dir": "huggingface-tool-builder",
-      "path": "skills/huggingface-tool-builder",
-      "name": "huggingface-tool-builder",
-      "license": "Apache-2.0",
-      "plugin": null,
-      "mirrored": true,
-      "compatibility": null,
-      "declaredAgents": [
-        "claude-code",
-        "codex",
-        "gemini-cli",
-        "cursor"
-      ],
-      "installMode": "skill",
-      "contentHash": "0d7032e4fcf7ea9c423feca4a856e5f3aff36196f78b540047930fbb648cce75"
-    },
-    {
       "slug": "huggingface--huggingface-trackio",
       "source": "huggingface",
       "dir": "huggingface-trackio",
@@ -1753,7 +1658,7 @@
         "cursor"
       ],
       "installMode": "skill",
-      "contentHash": "d450ec5d66be2240c18d4a14cb6fe08e1cec081db4cdde3e657ad4f3c8733869"
+      "contentHash": "416008e0a8f000e94b9541c99295a2e6b457748498f572709b2c0ae527fa8ddd"
     },
     {
       "slug": "huggingface--huggingface-zerogpu",
@@ -1791,7 +1696,7 @@
         "cursor"
       ],
       "installMode": "skill",
-      "contentHash": "0f1a83eb19aaff08daf02c1b86c7371e8546ed0abe8352f065cf005d5e0b6336"
+      "contentHash": "7d34282b53e4f2741cce638bfa6f28187e5d3fa3b29845c0db5b7897e895d507"
     },
     {
       "slug": "huggingface--transformers-js",
@@ -4462,7 +4367,7 @@
       "compatibility": null,
       "declaredAgents": [],
       "installMode": "skill",
-      "contentHash": "c5fe651b764793b596c5c266fdab0cd1eb5c3806edbf95d1f80a170a211ae3af"
+      "contentHash": "f6b27682ec434553d1fd8c303a2ad57af21627b3e1446bf11662a684aec4a663"
     },
     {
       "slug": "vercel--writing-guidelines",

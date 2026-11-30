@@ -1,5 +1,5 @@
-Source: https://github.com/huggingface/skills/tree/25910b3d0ba31a2ba102f901cdc9e008c278a69c/skills/transformers-js
-Commit: 25910b3d0ba31a2ba102f901cdc9e008c278a69c
+Source: https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/transformers-js
+Commit: aafb3adfb80951cc90836cc6fd17bb345aa49eef
 Declared license: Apache-2.0
 Mirror decision: recognized-open-license
 
