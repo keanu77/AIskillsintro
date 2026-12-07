@@ -1,5 +1,5 @@
-Source: https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/theme-factory
-Commit: e4bb5d960d87126ff3b3a8af1a104b7db67560ba
+Source: https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/theme-factory
+Commit: c82f95bc9d46711013adb11f692bcd915f559ce0
 Declared license: Complete terms in LICENSE.txt
 Mirror decision: recognized-open-license
 
