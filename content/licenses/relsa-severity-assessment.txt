@@ -1,5 +1,5 @@
-Source: https://github.com/K-Dense-AI/scientific-agent-skills/tree/4c84072e38c381581b8217a314211d24cc20a4d3/skills/relsa-severity-assessment
-Commit: 4c84072e38c381581b8217a314211d24cc20a4d3
+Source: https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/relsa-severity-assessment
+Commit: 06ce43d059369d7e1d7c3dad9f9df57c120f9368
 Declared license: MIT
 Mirror decision: recognized-open-license
 

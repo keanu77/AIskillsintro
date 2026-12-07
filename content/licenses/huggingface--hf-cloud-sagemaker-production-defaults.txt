@@ -1,5 +1,5 @@
-Source: https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/hf-cloud-sagemaker-production-defaults
-Commit: aafb3adfb80951cc90836cc6fd17bb345aa49eef
+Source: https://github.com/huggingface/skills/tree/b76dfd959d2b2efdd4ccd385df702a962b659cf2/skills/hf-cloud-sagemaker-production-defaults
+Commit: b76dfd959d2b2efdd4ccd385df702a962b659cf2
 Declared license: not declared
 Mirror decision: recognized-open-license
 

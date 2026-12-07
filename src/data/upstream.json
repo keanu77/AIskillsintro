@@ -1,45 +1,45 @@
 {
-  "syncedAt": "2026-11-30",
+  "syncedAt": "2026-12-07",
   "sources": [
     {
       "id": "anthropic",
       "repo": "anthropics/skills",
-      "sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-      "stars": 202514,
-      "pushedAt": "2026-11-16T14:22:50Z",
-      "observedAt": "2026-11-30T09:30:19.650Z"
+      "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "stars": 205309,
+      "pushedAt": "2026-12-04T17:29:03Z",
+      "observedAt": "2026-12-07T09:29:37.272Z"
     },
     {
       "id": "k-dense",
       "repo": "K-Dense-AI/scientific-agent-skills",
-      "sha": "4c84072e38c381581b8217a314211d24cc20a4d3",
-      "stars": 59000,
-      "pushedAt": "2026-11-30T09:18:39Z",
-      "observedAt": "2026-11-30T09:30:19.650Z"
+      "sha": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "stars": 59803,
+      "pushedAt": "2026-12-07T09:22:48Z",
+      "observedAt": "2026-12-07T09:29:37.272Z"
     },
     {
       "id": "openai",
       "repo": "openai/plugins",
       "sha": "981b02c0c44058b595f3b4180002c3ae3c806d40",
-      "stars": 8459,
+      "stars": 8590,
       "pushedAt": "2026-11-18T19:14:28Z",
-      "observedAt": "2026-11-30T09:30:19.650Z"
+      "observedAt": "2026-12-07T09:29:37.272Z"
     },
     {
       "id": "vercel",
       "repo": "vercel-labs/agent-skills",
       "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-      "stars": 35200,
+      "stars": 35578,
       "pushedAt": "2026-11-20T19:20:13Z",
-      "observedAt": "2026-11-30T09:30:19.650Z"
+      "observedAt": "2026-12-07T09:29:37.272Z"
     },
     {
       "id": "huggingface",
       "repo": "huggingface/skills",
-      "sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
-      "stars": 11432,
-      "pushedAt": "2026-11-26T15:52:32Z",
-      "observedAt": "2026-11-30T09:30:19.650Z"
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+      "stars": 11482,
+      "pushedAt": "2026-12-04T13:41:25Z",
+      "observedAt": "2026-12-07T09:29:37.272Z"
     }
   ],
   "skills": [
@@ -520,7 +520,7 @@
         "claude-code"
       ],
       "installMode": "skill",
-      "contentHash": "0a3df5ad9793ae40fc4bcbfdd2bdc60ebc82c51d4e67e959e9128ddc1d305003"
+      "contentHash": "85568e6482e465c8c4db09613f93177d2c3aaa180e04a36b5677cb85fc320ae9"
     },
     {
       "slug": "clinical-decision-support",
@@ -1507,25 +1507,6 @@
       ],
       "installMode": "skill",
       "contentHash": "a82366f482f1ee9e9e52c6d521e6fff71b2b4f5f52840e5714e0ad59d6a57576"
-    },
-    {
-      "slug": "huggingface--huggingface-best",
-      "source": "huggingface",
-      "dir": "huggingface-best",
-      "path": "skills/huggingface-best",
-      "name": "huggingface-best",
-      "license": "Apache-2.0",
-      "plugin": null,
-      "mirrored": true,
-      "compatibility": null,
-      "declaredAgents": [
-        "claude-code",
-        "codex",
-        "gemini-cli",
-        "cursor"
-      ],
-      "installMode": "skill",
-      "contentHash": "c194d33c8cfef09f9931377ac7ff1f132eeeead1fb42d6be8be351b557988f9f"
     },
     {
       "slug": "huggingface--huggingface-datasets",
