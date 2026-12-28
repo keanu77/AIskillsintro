@@ -1,5 +1,5 @@
-Source: https://github.com/K-Dense-AI/scientific-agent-skills/tree/4c84072e38c381581b8217a314211d24cc20a4d3/skills/imaging-data-commons
-Commit: 4c84072e38c381581b8217a314211d24cc20a4d3
+Source: https://github.com/K-Dense-AI/scientific-agent-skills/tree/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/imaging-data-commons
+Commit: e4e38c16181e688f379e7fbe287a9fae882b447d
 Declared license: This skill is provided under the MIT License. IDC data itself has individual licensing (mostly CC-BY, some CC-NC) that must be respected when using the data.
 Mirror decision: unrecognized-declaration
 

@@ -1,5 +1,5 @@
-Source: https://github.com/openai/plugins/tree/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/notion/skills/notion-spec-to-implementation
-Commit: 981b02c0c44058b595f3b4180002c3ae3c806d40
+Source: https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/notion/skills/notion-spec-to-implementation
+Commit: e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3
 Declared license: not declared
 Mirror decision: recognized-open-license
 

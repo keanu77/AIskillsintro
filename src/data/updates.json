@@ -1,6 +1,27 @@
 {
   "runs": [
     {
+      "date": "2026-12-28",
+      "baseline": false,
+      "added": [],
+      "changed": [
+        "claude-api",
+        "huggingface--hf-cli",
+        "huggingface--huggingface-spaces",
+        "huggingface--huggingface-vision-trainer",
+        "vercel--composition-patterns",
+        "vercel--react-best-practices",
+        "vercel--react-native-skills",
+        "vercel--react-view-transitions",
+        "vercel--vercel-optimize"
+      ],
+      "removed": [
+        "huggingface--huggingface-best",
+        "huggingface--huggingface-lora-space-builder"
+      ],
+      "total": 239
+    },
+    {
       "date": "2026-11-30",
       "baseline": false,
       "added": [],
