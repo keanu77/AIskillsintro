@@ -1,5 +1,5 @@
-Source: https://github.com/K-Dense-AI/scientific-agent-skills/tree/4c84072e38c381581b8217a314211d24cc20a4d3/skills/nextflow
-Commit: 4c84072e38c381581b8217a314211d24cc20a4d3
+Source: https://github.com/K-Dense-AI/scientific-agent-skills/tree/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/nextflow
+Commit: e4e38c16181e688f379e7fbe287a9fae882b447d
 Declared license: Apache-2.0
 Mirror decision: recognized-open-license
 

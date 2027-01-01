@@ -1,45 +1,45 @@
 {
-  "syncedAt": "2026-11-30",
+  "syncedAt": "2026-12-28",
   "sources": [
     {
       "id": "anthropic",
       "repo": "anthropics/skills",
-      "sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-      "stars": 202514,
-      "pushedAt": "2026-11-16T14:22:50Z",
-      "observedAt": "2026-11-30T09:30:19.650Z"
+      "sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "stars": 212917,
+      "pushedAt": "2026-12-22T19:50:01Z",
+      "observedAt": "2026-12-28T07:46:08.545Z"
     },
     {
       "id": "k-dense",
       "repo": "K-Dense-AI/scientific-agent-skills",
-      "sha": "4c84072e38c381581b8217a314211d24cc20a4d3",
-      "stars": 59000,
-      "pushedAt": "2026-11-30T09:18:39Z",
-      "observedAt": "2026-11-30T09:30:19.650Z"
+      "sha": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "stars": 61973,
+      "pushedAt": "2026-12-21T09:16:34Z",
+      "observedAt": "2026-12-28T07:46:08.545Z"
     },
     {
       "id": "openai",
       "repo": "openai/plugins",
-      "sha": "981b02c0c44058b595f3b4180002c3ae3c806d40",
-      "stars": 8459,
-      "pushedAt": "2026-11-18T19:14:28Z",
-      "observedAt": "2026-11-30T09:30:19.650Z"
+      "sha": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
+      "stars": 13377,
+      "pushedAt": "2026-12-23T20:18:15Z",
+      "observedAt": "2026-12-28T07:46:08.545Z"
     },
     {
       "id": "vercel",
       "repo": "vercel-labs/agent-skills",
-      "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-      "stars": 35200,
-      "pushedAt": "2026-11-20T19:20:13Z",
-      "observedAt": "2026-11-30T09:30:19.650Z"
+      "sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "stars": 36450,
+      "pushedAt": "2026-12-11T12:34:38Z",
+      "observedAt": "2026-12-28T07:46:08.545Z"
     },
     {
       "id": "huggingface",
       "repo": "huggingface/skills",
-      "sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
-      "stars": 11432,
-      "pushedAt": "2026-11-26T15:52:32Z",
-      "observedAt": "2026-11-30T09:30:19.650Z"
+      "sha": "a36995947892afcd42e27f168c9d9962f54ff273",
+      "stars": 11576,
+      "pushedAt": "2026-12-17T13:46:03Z",
+      "observedAt": "2026-12-28T07:46:08.545Z"
     }
   ],
   "skills": [
@@ -520,7 +520,7 @@
         "claude-code"
       ],
       "installMode": "skill",
-      "contentHash": "0a3df5ad9793ae40fc4bcbfdd2bdc60ebc82c51d4e67e959e9128ddc1d305003"
+      "contentHash": "d02fe3af841e89df98064a0b10f0fe5cefe09d4b3de0990ce7cc5aaed4aee222"
     },
     {
       "slug": "clinical-decision-support",
@@ -1365,7 +1365,7 @@
       "license": "Apache-2.0",
       "plugin": null,
       "mirrored": true,
-      "compatibility": null,
+      "compatibility": "Requires a terminal where the `hf` CLI can be installed and run.",
       "declaredAgents": [
         "claude-code",
         "codex",
@@ -1373,7 +1373,7 @@
         "cursor"
       ],
       "installMode": "skill",
-      "contentHash": "f386b54edba4e3a652d3d1cb92c96feb8d664aac894004af0a75ca2fb11f9b05"
+      "contentHash": "2f63f3619930dd868305bfc4278b5a80489e5346c7068e5ce7410a9137208ea1"
     },
     {
       "slug": "huggingface--hf-cloud-aws-context-discovery",
@@ -1509,25 +1509,6 @@
       "contentHash": "a82366f482f1ee9e9e52c6d521e6fff71b2b4f5f52840e5714e0ad59d6a57576"
     },
     {
-      "slug": "huggingface--huggingface-best",
-      "source": "huggingface",
-      "dir": "huggingface-best",
-      "path": "skills/huggingface-best",
-      "name": "huggingface-best",
-      "license": "Apache-2.0",
-      "plugin": null,
-      "mirrored": true,
-      "compatibility": null,
-      "declaredAgents": [
-        "claude-code",
-        "codex",
-        "gemini-cli",
-        "cursor"
-      ],
-      "installMode": "skill",
-      "contentHash": "c194d33c8cfef09f9931377ac7ff1f132eeeead1fb42d6be8be351b557988f9f"
-    },
-    {
       "slug": "huggingface--huggingface-datasets",
       "source": "huggingface",
       "dir": "huggingface-datasets",
@@ -1566,25 +1547,6 @@
       "contentHash": "fcb361a3f61e9f789a5f1fac559b3a3e13e0e4eab7d20e1ed1f9990ae8a5511b"
     },
     {
-      "slug": "huggingface--huggingface-lora-space-builder",
-      "source": "huggingface",
-      "dir": "huggingface-lora-space-builder",
-      "path": "skills/huggingface-lora-space-builder",
-      "name": "huggingface-lora-space-builder",
-      "license": "Apache-2.0",
-      "plugin": null,
-      "mirrored": true,
-      "compatibility": null,
-      "declaredAgents": [
-        "claude-code",
-        "codex",
-        "gemini-cli",
-        "cursor"
-      ],
-      "installMode": "skill",
-      "contentHash": "88ddae101d0c233d8d8a6423c0d95379f7ba3b012f1e9a4c79cbe5d7593a0c13"
-    },
-    {
       "slug": "huggingface--huggingface-papers",
       "source": "huggingface",
       "dir": "huggingface-papers",
@@ -1620,7 +1582,7 @@
         "cursor"
       ],
       "installMode": "skill",
-      "contentHash": "60fbac8b2234bcbffd0ba567ae996c2db144ae42eb0783e9706520b002f3df61"
+      "contentHash": "03ab81cd3173940a7b114ecc7186c360d137916cce4dcd2bd9893157bf702c87"
     },
     {
       "slug": "huggingface--huggingface-trackio",
@@ -1658,7 +1620,7 @@
         "cursor"
       ],
       "installMode": "skill",
-      "contentHash": "416008e0a8f000e94b9541c99295a2e6b457748498f572709b2c0ae527fa8ddd"
+      "contentHash": "2eb25b196db2798a2853af332682de64de74f323eaab2cb9633ea6f787293746"
     },
     {
       "slug": "huggingface--huggingface-zerogpu",
@@ -4269,7 +4231,7 @@
       "compatibility": null,
       "declaredAgents": [],
       "installMode": "skill",
-      "contentHash": "6ae24777f49e3db192e2916cacd56edca1a8d2c502033753fc3582061ec1819e"
+      "contentHash": "864c36db3db85089c65b197c46cfef3a3a60d8c41d6a1f2ee5015ae311255311"
     },
     {
       "slug": "vercel--deploy-to-vercel",
@@ -4297,7 +4259,7 @@
       "compatibility": null,
       "declaredAgents": [],
       "installMode": "skill",
-      "contentHash": "f37f741322e4c7e4affb0ead092fe049d11a4bb818bbacc886d595cf1c2a0ecd"
+      "contentHash": "488deb1c859d62ec5bd489123646fad50d2b3ff45204d73a38688b2c26979952"
     },
     {
       "slug": "vercel--react-native-skills",
@@ -4311,7 +4273,7 @@
       "compatibility": null,
       "declaredAgents": [],
       "installMode": "skill",
-      "contentHash": "81e752eb775c6ca3a1bfb947c4e1e7dfb2a859caeba504fb26fd07393a7e9121"
+      "contentHash": "f6bd18f91f4b405c7a40038635b82b2d45a0143ee3b4132cd038c78a207260cf"
     },
     {
       "slug": "vercel--react-view-transitions",
@@ -4325,7 +4287,7 @@
       "compatibility": null,
       "declaredAgents": [],
       "installMode": "skill",
-      "contentHash": "d52e790cbc54056076fe8b3f112472b6e6c68f45ab748867aa84a5e2ebb22424"
+      "contentHash": "bd43bf4d1b0c13dcac5d322043ed5f284d4cd03795681bbcfc4d40815164c5c0"
     },
     {
       "slug": "vercel--vercel-cli-with-tokens",
@@ -4353,7 +4315,7 @@
       "compatibility": null,
       "declaredAgents": [],
       "installMode": "skill",
-      "contentHash": "5af2aae3b73040eb08a3cba7be18bbeaa9767f744ac5ace416c2dddd1724fc85"
+      "contentHash": "26007390e0178af93356147af4f88e8fade822e42d23edbdf2cbf018b9959fbf"
     },
     {
       "slug": "vercel--web-design-guidelines",

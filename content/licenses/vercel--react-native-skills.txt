@@ -1,4 +1,4 @@
-Source: https://github.com/vercel-labs/agent-skills/tree/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/react-native-skills
-Commit: 5a37a6329fbad3666c3207392a6a7c0110e92efb
+Source: https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-native-skills
+Commit: 18e8440f8e9eebe072fe1617bf19af957e942a97
 Declared license: MIT
 Mirror decision: recognized-open-license
